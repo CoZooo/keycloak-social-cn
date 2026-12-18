@@ -1,0 +1,2 @@
+com.cozooo.keycloak.socialcn.provider.QQIdentityProviderFactory
+com.cozooo.keycloak.socialcn.provider.WeChatIdentityProviderFactory
